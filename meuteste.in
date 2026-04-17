@@ -1,0 +1,11 @@
+4 5
+1,Movie A,Action,Dir X,2020
+2,Movie B,Drama,Dir Y,2021
+3,Movie C,Action,Dir X,2022
+4,Movie D,Action,Dir Z,2023
+1,1,5
+1,2,5
+2,3,5
+2,4,5
+3,1,5
+RECOMENDAR 1 ESPECIALIDADE
